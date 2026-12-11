@@ -353,6 +353,7 @@
   }
   var pnav = $$(".plist__nav a");
   if (pnav.length && "IntersectionObserver" in w) {
+    pnav[0].classList.add("is-active");
     var io2 = new IntersectionObserver(function (es) {
       es.forEach(function (en) {
         if (en.isIntersecting) {

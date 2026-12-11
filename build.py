@@ -36,7 +36,7 @@ REVIEWS = load("reviews")
 FAQ = load("faq")
 PORTFOLIO = load("portfolio")
 GALLERY = load("gallery")
-POSTS = load("posts")
+POSTS = [p for p in load("posts") if len(re.sub("<[^>]+>", "", p["html"]).strip()) > 50]  # drop empty/technical posts
 PAGES = load("pages")
 IMG_SIZES = load("image_sizes")
 
@@ -1344,7 +1344,10 @@ def build_blog():
 <h1 class="h1 mt-s" style="max-width:900px">{esc(p["title"])}</h1></div></section>
 <section class="section" style="padding-top:clamp(40px,5vw,64px)"><div class="wrap article-grid"><article class="prose">{hero_img}{html_}</article>{side}</div></section>
 <section class="section section--sand"><div class="wrap">{sec_head("Читайте також", "Інші статті")}<div class="posts">{"".join(post_card(x) for x in related)}</div></div></section>'''
-        page(p["path"], p.get("seo_title") or p["title"], p["desc"] or p["title"], body, og=p["image"] or None, schema=[crumbs_schema(crumbs, p["path"]), {
+        st = p.get("seo_title") or p["title"]
+        dup = sum(1 for x in POSTS if (x.get("seo_title") or x["title"]) == st) > 1
+        ds = p["desc"] if p["desc"] and sum(1 for x in POSTS if x["desc"] == p["desc"]) == 1 else re.sub(r"\s+", " ", re.sub("<[^>]+>", " ", p["html"])).strip()[:220]
+        page(p["path"], p["title"] if dup else st, ds or p["title"], body, og=p["image"] or None, schema=[crumbs_schema(crumbs, p["path"]), {
             "@context": "https://schema.org", "@type": "Article", "headline": p["title"], "datePublished": d, "image": DOMAIN + p["image"] if p["image"] else None,
             "author": {"@type": "Organization", "name": "Yeremchuk Dental"}, "publisher": {"@type": "Organization", "name": "Yeremchuk Dental"}, "mainEntityOfPage": DOMAIN + p["path"]}])
 
