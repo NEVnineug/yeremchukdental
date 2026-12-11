@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /dyakuyu/
+
+Sitemap: https://yeremchukdental.ua/sitemap.xml

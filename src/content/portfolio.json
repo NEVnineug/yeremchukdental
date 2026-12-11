@@ -1,0 +1,38 @@
+[
+ {
+  "title": "Відбілювання, Пацієнт Олександр",
+  "direction": "Відбілювання",
+  "after": "/assets/img/portfolio/vidbilyuvannya-oleksandr-after.webp",
+  "before": "/assets/img/portfolio/vidbilyuvannya-oleksandr-before.webp"
+ },
+ {
+  "title": "Реставрація, Пацієнт Тетяна",
+  "direction": "Реставрація",
+  "after": "/assets/img/portfolio/chabanyuk-tetyana-pislya.webp",
+  "before": "/assets/img/portfolio/chabanyuk-tetyana-do.webp"
+ },
+ {
+  "title": "Реставрація, Пацієнт Анастасія",
+  "direction": "Реставрація",
+  "after": "/assets/img/portfolio/nikolayeva-gengriyetta-pislya-scaled.webp",
+  "before": "/assets/img/portfolio/nikolayeva-gengriyetta-do-scaled.webp"
+ },
+ {
+  "title": "Імплантація, Пацієнт Андрій",
+  "direction": "Імплантація",
+  "after": "/assets/img/portfolio/img-20210803-192556-scaled.webp",
+  "before": "/assets/img/portfolio/img-20201110-154758-scaled.webp"
+ },
+ {
+  "title": "Імплантація, Пацієнт Ольга",
+  "direction": "Імплантація",
+  "after": "/assets/img/portfolio/img-20210303-102542.webp",
+  "before": "/assets/img/portfolio/img-20210219-201538.webp"
+ },
+ {
+  "title": "Імплантація, Пацієнт Марія",
+  "direction": "Імплантація, Металокераміка на зубах і імплантах",
+  "after": "/assets/img/portfolio/pislya.webp",
+  "before": "/assets/img/portfolio/do-scaled.webp"
+ }
+]

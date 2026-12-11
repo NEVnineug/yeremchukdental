@@ -1,0 +1,567 @@
+{
+ "categories": [
+  {
+   "name": "Імплантація зубів",
+   "path": "/service/implantacziya-zubiv/",
+   "icon_alt": "Іконка Імплантація зубів",
+   "children": [
+    {
+     "name": "Імплантація жувальних зубів",
+     "path": "/service/implantacziya-zubiv/implantacziya-zhuvalnyh-zubiv/"
+    },
+    {
+     "name": "Імплантація зубів мудрості",
+     "path": "/service/implantacziya-zubiv/implantacziya-zubiv-mudrosti/"
+    },
+    {
+     "name": "Імплантація одного зуба",
+     "path": "/service/implantacziya-zubiv/implantacziya-odnogo-zuba/"
+    },
+    {
+     "name": "Імплантація зубів All-On-6",
+     "path": "/service/implantacziya-zubiv/implantacziya-zubiv-all-on-6/"
+    },
+    {
+     "name": "Імплантація зубів All-on-4",
+     "path": "/service/implantacziya-zubiv/implantacziya-zubiv-all-on-4/"
+    },
+    {
+     "name": "Імплантація зубів під час вагітності",
+     "path": "/service/implantacziya-zubiv/implantacziya-zubiv-pid-chas-vagitnosti/"
+    },
+    {
+     "name": "Імплантація зубів верхньої щелепи",
+     "path": "/service/implantacziya-zubiv/implantacziya-zubiv-verhnoyi-shhelepy-shukayete-nadijnu-stomatologiyu-de-implantacziya-verhnih-zubiv-vykonuyetsya-za-vyshhym-rozryadom-svoyi-poslugy-proponuye-stomatologichna-klinika-royal-den/"
+    },
+    {
+     "name": "Імпланти зубів нижньої щелепи",
+     "path": "/service/implantacziya-zubiv/implanty-zubiv-nyzhnoyi-shhelepy/"
+    },
+    {
+     "name": "Імплантація зубів під ключ",
+     "path": "/service/implantacziya-zubiv/implantacziya-zubiv-pid-klyuch/"
+    },
+    {
+     "name": "Імплантація передніх зубів",
+     "path": "/service/implantacziya-zubiv/implantacziya-perednih-zubiv/"
+    },
+    {
+     "name": "Імплантація після видалення",
+     "path": "/service/implantacziya-zubiv/implantacziya-pislya-vydalennya/"
+    },
+    {
+     "name": "Лазерна імплантація зубів",
+     "path": "/service/implantacziya-zubiv/lazerna-implantacziya-zubiv/"
+    },
+    {
+     "name": "Одномоментна імплантація",
+     "path": "/service/implantacziya-zubiv/odnomomentna-implantacziya/"
+    },
+    {
+     "name": "Повна імплантація",
+     "path": "/service/implantacziya-zubiv/povna-implantacziya/"
+    },
+    {
+     "name": "Дентальна імплантація зубів",
+     "path": "/service/implantacziya-zubiv/dentalna-implantacziya-zubiv/"
+    },
+    {
+     "name": "Базальна імплантація зубів",
+     "path": "/service/implantacziya-zubiv/bazalna-implantacziya-zubiv/"
+    },
+    {
+     "name": "Імпланти, які ми використовуємо",
+     "path": "/service/implantacziya-zubiv/implanty-yaki-my-vykorystovuyemo/"
+    },
+    {
+     "name": "Одноетапна (експрес) імплантація зубів",
+     "path": "/service/implantacziya-zubiv/odnoetapna-ekspres-implantacziya-zubiv/"
+    },
+    {
+     "name": "Імплантація при повній відсутності зубів",
+     "path": "/service/implantacziya-zubiv/implantacziya-pry-povnij-vidsutnosti-zubiv/"
+    }
+   ]
+  },
+  {
+   "name": "Профілактична стоматологія",
+   "path": "/service/profilaktychna-stomatologiya/",
+   "icon_alt": "",
+   "children": [
+    {
+     "name": "Герметизація фісур",
+     "path": "/service/profilaktychna-stomatologiya/germetyzacziya-fisur/"
+    },
+    {
+     "name": "Фторування зубів",
+     "path": "/service/profilaktychna-stomatologiya/ftoruvannya-zubiv/"
+    }
+   ]
+  },
+  {
+   "name": "Вініри/ Естетичне протезування",
+   "path": "/service/viniri-estetichne-protezuvannya/",
+   "icon_alt": "Іконка Вініри/ Естетичне протезування",
+   "children": [
+    {
+     "name": "Люмініри",
+     "path": "/service/viniri-estetichne-protezuvannya/vstanovlennya-lyuminiriv-v-ivano-frankivsku/"
+    },
+    {
+     "name": "Голлівудська посмішка",
+     "path": "/service/viniri-estetichne-protezuvannya/gollivudska-posmishka/"
+    },
+    {
+     "name": "Керамічні вініри",
+     "path": "/service/viniri-estetichne-protezuvannya/keramichni-viniry/"
+    },
+    {
+     "name": "Прямі вініри",
+     "path": "/service/viniri-estetichne-protezuvannya/pryami-viniry/"
+    },
+    {
+     "name": "Композитні вініри",
+     "path": "/service/viniri-estetichne-protezuvannya/kompozytni-viniry/"
+    },
+    {
+     "name": "Вініри голлівудські",
+     "path": "/service/viniri-estetichne-protezuvannya/viniry-gollivudski/"
+    }
+   ]
+  },
+  {
+   "name": "Протезування зубів",
+   "path": "/service/protezuvannya-zubiv/",
+   "icon_alt": "Іконка Протезування зубів в Івано-Франківську",
+   "children": [
+    {
+     "name": "Адгезивне протезування зубів",
+     "path": "/service/protezuvannya-zubiv/adgezivne-protezuvannya-zubiv/"
+    },
+    {
+     "name": "Незнімне протезування зубів",
+     "path": "/service/protezuvannya-zubiv/neznimne-protezuvannya-zubiv/"
+    },
+    {
+     "name": "Протезування жувальних зубів",
+     "path": "/service/protezuvannya-zubiv/protezuvannya-zhuvalnih-zubiv/"
+    },
+    {
+     "name": "Повне протезування зубів",
+     "path": "/service/protezuvannya-zubiv/povne-protezuvannya-zubiv/"
+    },
+    {
+     "name": "Протезування нижньої щелепи",
+     "path": "/service/protezuvannya-zubiv/protezuvannya-nyzhnoyi-shhelepy/"
+    },
+    {
+     "name": "Протезування передніх зубів",
+     "path": "/service/protezuvannya-zubiv/protezuvannya-perednih-zubiv/"
+    },
+    {
+     "name": "Нейлонові зубні протези",
+     "path": "/service/protezuvannya-zubiv/nejlonovi-zubni-protezy/"
+    },
+    {
+     "name": "Часткове протезування зубів",
+     "path": "/service/protezuvannya-zubiv/chastkove-protezuvannya-zubiv/"
+    },
+    {
+     "name": "Бюгельні протези",
+     "path": "/service/protezuvannya-zubiv/byugelnyj-protez/"
+    },
+    {
+     "name": "Протезування за відсутності великої кількості зубів",
+     "path": "/service/protezuvannya-zubiv/protezuvannya-za-vidsutnosti-velykoyi-kilkosti-zubiv/"
+    },
+    {
+     "name": "Частковий зубний протез на верхню щелепу",
+     "path": "/service/protezuvannya-zubiv/chastkovyj-zubnyj-protez-na-verhnyu-shhelepu/"
+    },
+    {
+     "name": "Знімний протез на верхню щелепу",
+     "path": "/service/protezuvannya-zubiv/znimnyj-protez-na-verhnyu-shhelepu/"
+    },
+    {
+     "name": "Знімні протези на імплантах",
+     "path": "/service/protezuvannya-zubiv/znimni-protezy-na-implantah/"
+    },
+    {
+     "name": "Знімні протези за відсутності зубів",
+     "path": "/service/protezuvannya-zubiv/znimni-protezy-za-vidsutnosti-zubiv/"
+    },
+    {
+     "name": "Повні змінні протези",
+     "path": "/service/protezuvannya-zubiv/773-2/"
+    },
+    {
+     "name": "Повний знімний верхній протез",
+     "path": "/service/protezuvannya-zubiv/povnyj-znimnyj-verhnij-protez/"
+    },
+    {
+     "name": "Зубні коронки",
+     "path": "/service/protezuvannya-zubiv/zubni-koronky-v-ivano-frankivsku/"
+    },
+    {
+     "name": "Протезування верхньої щелепи",
+     "path": "/service/protezuvannya-zubiv/protezuvannya-verhnoyi-shhelepy/"
+    }
+   ]
+  },
+  {
+   "name": "Видалення зубів",
+   "path": "/service/vidalennya-zubiv/",
+   "icon_alt": "Іконка Видалення зубів в Івано-Франківську",
+   "children": [
+    {
+     "name": "Видалення зуба вагітним",
+     "path": "/service/vidalennya-zubiv/vidalennya-zuba-vagitnim/"
+    },
+    {
+     "name": "Складне видалення зуба",
+     "path": "/service/vidalennya-zubiv/skladne-vidalennya-zuba/"
+    },
+    {
+     "name": "Видалення верхнього зуба",
+     "path": "/service/vidalennya-zubiv/vidalennya-verhnogo-zuba/"
+    },
+    {
+     "name": "Видалення кісти зуба",
+     "path": "/service/vidalennya-zubiv/vydalennya-kisty-zuba/"
+    },
+    {
+     "name": "Видалення кісти зуба із застосуванням лазера",
+     "path": "/service/vidalennya-zubiv/vydalennya-kisty-zuba-iz-zastosuvannyam-lazera/"
+    },
+    {
+     "name": "Видалення зуба під наркозом",
+     "path": "/service/vidalennya-zubiv/vydalennya-zuba-pid-narkozom/"
+    },
+    {
+     "name": "Видалення корінного зуба",
+     "path": "/service/vidalennya-zubiv/vydalennya-korinnogo-zuba/"
+    },
+    {
+     "name": "Видалення кореня зуба",
+     "path": "/service/vidalennya-zubiv/vydalennya-korenya-zuba/"
+    },
+    {
+     "name": "Видалення молочних зубів у дітей",
+     "path": "/service/vidalennya-zubiv/vydalennya-molochnyh-zubiv-u-ditej/"
+    },
+    {
+     "name": "Видалення ретинованого зуба",
+     "path": "/service/vidalennya-zubiv/vydalennya-ratynovanogo-zuba/"
+    },
+    {
+     "name": "Видалення зубного нерва",
+     "path": "/service/vidalennya-zubiv/vydalennya-zubnogo-nerva/"
+    },
+    {
+     "name": "Видалення нижніх зубів",
+     "path": "/service/vidalennya-zubiv/vydalennya-nyzhnih-zubiv/"
+    },
+    {
+     "name": "Видалення зуба мудрості",
+     "path": "/service/vidalennya-zubiv/vydalennya-zuba-mudrosti/"
+    },
+    {
+     "name": "Видалення нижнього зуба мудрості",
+     "path": "/service/vidalennya-zubiv/785-2/"
+    },
+    {
+     "name": "Видалення верхнього зуба мудрості",
+     "path": "/service/vidalennya-zubiv/vydalennya-verhnogo-zuba-mudrosti/"
+    }
+   ]
+  },
+  {
+   "name": "Ортодонт",
+   "path": "/service/virivnyuvannya-prikusu/",
+   "icon_alt": "Іконка Ортодонт в Івано-Франківську",
+   "children": [
+    {
+     "name": "Start Smaile",
+     "path": "/service/virivnyuvannya-prikusu/start-smaile/"
+    },
+    {
+     "name": "Інвізілайн",
+     "path": "/service/virivnyuvannya-prikusu/invizilajn/"
+    },
+    {
+     "name": "Сапфірові брекети",
+     "path": "/service/virivnyuvannya-prikusu/sapfirovi-brekety/"
+    },
+    {
+     "name": "Керамічні брекети",
+     "path": "/service/virivnyuvannya-prikusu/847-2/"
+    },
+    {
+     "name": "Металеві брекети",
+     "path": "/service/virivnyuvannya-prikusu/metalevi-brekety/"
+    },
+    {
+     "name": "Лінгвальні брекети",
+     "path": "/service/virivnyuvannya-prikusu/lingvalna-brekety/"
+    },
+    {
+     "name": "Пластикові брекети",
+     "path": "/service/virivnyuvannya-prikusu/plastykovi-brekety/"
+    },
+    {
+     "name": "Пластикові брекети Spirit",
+     "path": "/service/virivnyuvannya-prikusu/plastykovi-brekety-spirit/"
+    },
+    {
+     "name": "Виправлення мезиального прикусу",
+     "path": "/service/virivnyuvannya-prikusu/vypravlennya-mezyalnogo-prykusu/"
+    },
+    {
+     "name": "Виправлення відкритого прикусу",
+     "path": "/service/virivnyuvannya-prikusu/vypravlennya-vidkrytogo-prykusu/"
+    },
+    {
+     "name": "Виправлення прикусу вінірами",
+     "path": "/service/virivnyuvannya-prikusu/vypravlennya-prykusu-viniramy/"
+    },
+    {
+     "name": "Брекети",
+     "path": "/service/virivnyuvannya-prikusu/vypravlennya-prykusu-breketamy/"
+    },
+    {
+     "name": "Виправлення прикусу коронками",
+     "path": "/service/virivnyuvannya-prikusu/vypravlennya-prykusu-koronkamy/"
+    },
+    {
+     "name": "Виправлення прикусу в дорослих",
+     "path": "/service/virivnyuvannya-prikusu/vypravlennya-prykusu-v-doroslyh/"
+    },
+    {
+     "name": "Виправлення прикусу у дітей",
+     "path": "/service/virivnyuvannya-prikusu/vypravlennya-prykusu-u-ditej/"
+    },
+    {
+     "name": "Хірургічне виправлення",
+     "path": "/service/virivnyuvannya-prikusu/hirurgichne-vypravlennya/"
+    },
+    {
+     "name": "Виправлення прикусу без брекетів",
+     "path": "/service/virivnyuvannya-prikusu/vypravlennya-prykusu-bez-breketiv/"
+    },
+    {
+     "name": "Брекети на верхню щелепу",
+     "path": "/service/virivnyuvannya-prikusu/brekety-na-verhnyu-shhelepu/"
+    },
+    {
+     "name": "Самолігуючі брекети",
+     "path": "/service/virivnyuvannya-prikusu/samoliguyuchi-brekety/"
+    },
+    {
+     "name": "Брекети на нижню щелепу",
+     "path": "/service/virivnyuvannya-prikusu/brekety-na-nyzhnyu-shhelepu/"
+    },
+    {
+     "name": "Виправлення прикусу брекетами",
+     "path": "/service/virivnyuvannya-prikusu/vypravlennya-prykusu-breketamy-2/"
+    },
+    {
+     "name": "Елайнери",
+     "path": "/service/virivnyuvannya-prikusu/elajnery/"
+    }
+   ]
+  },
+  {
+   "name": "Відбілювання зубів",
+   "path": "/service/vidbilyuvannya-zubiv/",
+   "icon_alt": "Іконка Відбілювання зубів в Івано-Франківську",
+   "children": [
+    {
+     "name": "Вибілювання Zoom",
+     "path": "/service/vidbilyuvannya-zubiv/vybilyuvannya-zoom-2/"
+    },
+    {
+     "name": "Фотовибілювання зубів",
+     "path": "/service/vidbilyuvannya-zubiv/fotovybilyuvannya-zubiv/"
+    },
+    {
+     "name": "Вибілювання Zoom3",
+     "path": "/service/vidbilyuvannya-zubiv/vybilyuvannya-zoom3/"
+    },
+    {
+     "name": "Відбілювання Zoom4",
+     "path": "/service/vidbilyuvannya-zubiv/vidbilyuvannya-zoom4/"
+    }
+   ]
+  },
+  {
+   "name": "Лікування зубів",
+   "path": "/service/likuvannya-restavracziya-zubiv/",
+   "icon_alt": "Іконка Лікування зубів в Івано-Франківську",
+   "children": [
+    {
+     "name": "Лікування міжзубного карієсу",
+     "path": "/service/likuvannya-restavracziya-zubiv/likuvannya-mizhzubnogo-kariyesu/"
+    },
+    {
+     "name": "Лікування глибокого карієсу",
+     "path": "/service/likuvannya-restavracziya-zubiv/likuvannya-glybokogo-kariyesu/"
+    },
+    {
+     "name": "Лікування карієсу без свердління карієсу",
+     "path": "/service/likuvannya-restavracziya-zubiv/likuvannya-kariyesu-bez-sverdlinnya-kariyesu/"
+    },
+    {
+     "name": "Пломбування зубів",
+     "path": "/service/likuvannya-restavracziya-zubiv/plombuvannya-zubiv/"
+    },
+    {
+     "name": "Поверхневий карієс",
+     "path": "/service/likuvannya-restavracziya-zubiv/poverhnevyj-kariyes/"
+    },
+    {
+     "name": "Лікування зубів під мікроскопом",
+     "path": "/service/likuvannya-restavracziya-zubiv/likuvannya-zubiv-pid-mikroskopom/"
+    },
+    {
+     "name": "Середній карієс",
+     "path": "/service/likuvannya-restavracziya-zubiv/serednij-kariyes/"
+    },
+    {
+     "name": "Лікування зубів уві сні",
+     "path": "/service/likuvannya-restavracziya-zubiv/likuvannya-zubiv-uvi-sni/"
+    }
+   ]
+  },
+  {
+   "name": "Лікування ясен",
+   "path": "/service/likuvannya-yasen/",
+   "icon_alt": "Іконка Лікування ясен",
+   "children": [
+    {
+     "name": "Лікування пародонтиту",
+     "path": "/service/likuvannya-yasen/likuvannya-paradontitu/"
+    },
+    {
+     "name": "Лікування пародонтозу",
+     "path": "/service/likuvannya-yasen/lazerne-likuvannya-parodontozu/"
+    },
+    {
+     "name": "Лікування гінгівіту",
+     "path": "/service/likuvannya-yasen/likuvannya-gingivitu-v-ivano-frankivsku/"
+    }
+   ]
+  },
+  {
+   "name": "Дитяча стоматологія",
+   "path": "/service/dityacha-stomatologiya/",
+   "icon_alt": "Іконка Дитяча стоматологія в Івано-Франківську",
+   "children": [
+    {
+     "name": "Брекети для дітей",
+     "path": "/service/dityacha-stomatologiya/brekety-dlya-ditej/"
+    },
+    {
+     "name": "Лікування ясен у дітей",
+     "path": "/service/dityacha-stomatologiya/likuvannya-yasen-u-ditej/"
+    },
+    {
+     "name": "Лікування зубів під наркозом у дітей",
+     "path": "/service/dityacha-stomatologiya/likuvannya-zubiv-pid-narkozom-u-ditej/"
+    },
+    {
+     "name": "Лікування карієсу у дітей",
+     "path": "/service/dityacha-stomatologiya/likuvannya-kariyesu-u-ditej/"
+    },
+    {
+     "name": "Консультація дитячого стоматолога",
+     "path": "/service/dityacha-stomatologiya/konsultacziya-dytyachogo-stomatologa/"
+    },
+    {
+     "name": "Пульпіт у дітей",
+     "path": "/service/dityacha-stomatologiya/pulpit-u-ditej/"
+    },
+    {
+     "name": "Фторування зубів у дітей",
+     "path": "/service/dityacha-stomatologiya/ftoruvannya-zubiv-u-ditej/"
+    },
+    {
+     "name": "Герметизація фісур у дітей",
+     "path": "/service/dityacha-stomatologiya/germetyzacziya-fisur-u-ditej/"
+    }
+   ]
+  },
+  {
+   "name": "Естетична стоматологія",
+   "path": "/service/estetichna-stomatologiya/",
+   "icon_alt": "Іконка Естетична стоматологія в Івано-Франківську",
+   "children": [
+    {
+     "name": "Реставрація зубів",
+     "path": "/service/estetichna-stomatologiya/restavracziya-zubiv/"
+    }
+   ]
+  },
+  {
+   "name": "Професійна гігієна ротової порожнини",
+   "path": "/service/profesijna-gigiyena-porozhnini-rota/",
+   "icon_alt": "Іконка Професійна гігієна ротової порожнини в Івано-Франківську",
+   "children": [
+    {
+     "name": "Професійне чищення",
+     "path": "/service/profesijna-gigiyena-porozhnini-rota/profesijne-chyshhennya/"
+    },
+    {
+     "name": "Видалення зубного каменю",
+     "path": "/service/profesijna-gigiyena-porozhnini-rota/vydalennya-zubnogo-kamenyu/"
+    },
+    {
+     "name": "Комплексне чищення зубів",
+     "path": "/service/profesijna-gigiyena-porozhnini-rota/kompleksne-chyshhennya-zubiv/"
+    },
+    {
+     "name": "Ультразвукове чищення зубів",
+     "path": "/service/profesijna-gigiyena-porozhnini-rota/ultrazvukove-chyshhennya-zubiv/"
+    }
+   ]
+  },
+  {
+   "name": "Хірургічна стоматологія",
+   "path": "/service/hirurgichne-likuvannya/",
+   "icon_alt": "Іконка Хірургічна стоматологія в Івано-Франківську",
+   "children": [
+    {
+     "name": "Пластика вуздечки",
+     "path": "/service/hirurgichne-likuvannya/plastyka-vuzdechky/"
+    },
+    {
+     "name": "Резекція кореня зуба",
+     "path": "/service/hirurgichne-likuvannya/rezekcziya-korenya-zuba/"
+    }
+   ]
+  },
+  {
+   "name": "Лікування зубних каналів",
+   "path": "/service/likuvannya-kanaliv/",
+   "icon_alt": "Іконка Лікування зубних каналів в Івано-Франківську",
+   "children": [
+    {
+     "name": "Лікування зубних каналів під мікроскопом",
+     "path": "/service/likuvannya-kanaliv/likuvannya-zubnyh-kanaliv-pid-mikroskopom/"
+    }
+   ]
+  },
+  {
+   "name": "Консультація стоматолога",
+   "path": "/service/konsultacziya-stomatologa/",
+   "icon_alt": "",
+   "children": []
+  },
+  {
+   "name": "Консультація стоматолога онлайн",
+   "path": "/service/konsultacziya-stomatologa-onlajn/",
+   "icon_alt": "",
+   "children": []
+  }
+ ],
+ "singles": []
+}

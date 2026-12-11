@@ -1,0 +1,197 @@
+{
+ "categories": [
+  {
+   "name": "Імплантація зубів в місті Чернівці",
+   "path": "/chernivtsi/service/implantacziya-zubiv-chernivtsi/",
+   "icon_alt": "",
+   "children": [
+    {
+     "name": "Імплантація зубів All-On-6",
+     "path": "/chernivtsi/service/implantacziya-zubiv-chernivtsi/implantacziya-zubiv-all-on-6/"
+    },
+    {
+     "name": "Імплантація зубів All-on-4",
+     "path": "/chernivtsi/service/implantacziya-zubiv-chernivtsi/implantacziya-zubiv-all-on-4/"
+    },
+    {
+     "name": "Імплантація після видалення",
+     "path": "/chernivtsi/service/implantacziya-zubiv-chernivtsi/implantacziya-pislya-vydalennya/"
+    },
+    {
+     "name": "Одномоментна імплантація",
+     "path": "/chernivtsi/service/implantacziya-zubiv-chernivtsi/odnomomentna-implantacziya/"
+    },
+    {
+     "name": "Повна імплантація",
+     "path": "/chernivtsi/service/implantacziya-zubiv-chernivtsi/povna-implantacziya/"
+    },
+    {
+     "name": "Дентальна імплантація зубів",
+     "path": "/chernivtsi/service/implantacziya-zubiv-chernivtsi/dentalna-implantacziya-zubiv/"
+    }
+   ]
+  },
+  {
+   "name": "Видалення зубів",
+   "path": "/chernivtsi/service/vydalennya-zubiv/",
+   "icon_alt": "",
+   "children": [
+    {
+     "name": "Видалення кісти зуба",
+     "path": "/chernivtsi/service/vydalennya-zubiv/vydalennya-kisty-zuba/"
+    },
+    {
+     "name": "Видалення кореня зуба",
+     "path": "/chernivtsi/service/vydalennya-zubiv/vydalennya-korenya-zuba/"
+    },
+    {
+     "name": "Видалення молочних зубів у дітей",
+     "path": "/chernivtsi/service/vydalennya-zubiv/vydalennya-molochnyh-zubiv-u-ditej/"
+    },
+    {
+     "name": "Видалення зуба мудрості",
+     "path": "/chernivtsi/service/vydalennya-zubiv/vydalennya-zuba-mudrosti/"
+    }
+   ]
+  },
+  {
+   "name": "Лікування зубів",
+   "path": "/chernivtsi/service/likuvannya-zubiv/",
+   "icon_alt": "",
+   "children": [
+    {
+     "name": "Лікування зубів під мікроскопом",
+     "path": "/chernivtsi/service/likuvannya-zubiv/likuvannya-zubiv-pid-mikroskopom/"
+    },
+    {
+     "name": "Лікування міжзубного карієсу",
+     "path": "/chernivtsi/service/likuvannya-zubiv/likuvannya-mizhzubnogo-kariyesu/"
+    },
+    {
+     "name": "Лікування карієсу без свердління карієсу",
+     "path": "/chernivtsi/service/likuvannya-zubiv/likuvannya-kariyesu-bez-sverdlinnya-kariyesu/"
+    },
+    {
+     "name": "Пломбування зубів",
+     "path": "/chernivtsi/service/likuvannya-zubiv/plombuvannya-zubiv/"
+    }
+   ]
+  },
+  {
+   "name": "Професійна гігієна ротової порожнини",
+   "path": "/chernivtsi/service/profesijna-gigiyena-rotovoyi-porozhnyny/",
+   "icon_alt": "",
+   "children": []
+  },
+  {
+   "name": "Вініри",
+   "path": "/chernivtsi/service/viniry/",
+   "icon_alt": "",
+   "children": [
+    {
+     "name": "Керамічні вініри",
+     "path": "/chernivtsi/service/viniry/keramichni-viniry/"
+    },
+    {
+     "name": "Прямі вініри",
+     "path": "/chernivtsi/service/viniry/pryami-viniry/"
+    },
+    {
+     "name": "Композитні вініри",
+     "path": "/chernivtsi/service/viniry/kompozytni-viniry/"
+    }
+   ]
+  },
+  {
+   "name": "Брекети",
+   "path": "/chernivtsi/service/brekety/",
+   "icon_alt": "",
+   "children": [
+    {
+     "name": "Керамічні брекети",
+     "path": "/chernivtsi/service/brekety/keramichni-brekety/"
+    },
+    {
+     "name": "Металеві брекети",
+     "path": "/chernivtsi/service/brekety/metalevi-brekety/"
+    },
+    {
+     "name": "Лінгвальні брекети",
+     "path": "/chernivtsi/service/brekety/lingvalni-brekety/"
+    },
+    {
+     "name": "Самолігуючі брекети",
+     "path": "/chernivtsi/service/brekety/samoliguyuchi-brekety/"
+    }
+   ]
+  },
+  {
+   "name": "Елайнери",
+   "path": "/chernivtsi/service/elajnery/",
+   "icon_alt": "",
+   "children": []
+  },
+  {
+   "name": "Лікування ясен",
+   "path": "/chernivtsi/service/likuvannya-yasen-chernivtsi/",
+   "icon_alt": "",
+   "children": []
+  },
+  {
+   "name": "Лікування зубних каналів",
+   "path": "/chernivtsi/service/likuvannya-zubnyh-kanaliv/",
+   "icon_alt": "",
+   "children": []
+  },
+  {
+   "name": "Протезування зубів Чернівці",
+   "path": "/chernivtsi/service/protezuvannya-zubiv-chernivczi/",
+   "icon_alt": "",
+   "children": [
+    {
+     "name": "Повне протезування зубів",
+     "path": "/chernivtsi/service/protezuvannya-zubiv-chernivczi/povne-protezuvannya-zubiv/"
+    }
+   ]
+  },
+  {
+   "name": "Зубні коронки",
+   "path": "/chernivtsi/service/zubni-koronky/",
+   "icon_alt": "",
+   "children": [
+    {
+     "name": "Цирконієві коронки",
+     "path": "/chernivtsi/service/zubni-koronky/czyrkoniyevi-koronky/"
+    },
+    {
+     "name": "Металокерамічна коронка",
+     "path": "/chernivtsi/service/zubni-koronky/metalokeramichna-koronka/"
+    },
+    {
+     "name": "Керамічні зубні коронки",
+     "path": "/chernivtsi/service/zubni-koronky/keramichni-zubni-koronky/"
+    }
+   ]
+  },
+  {
+   "name": "Дитяча стоматологія",
+   "path": "/chernivtsi/service/dytyacha-stomatologiya/",
+   "icon_alt": "",
+   "children": [
+    {
+     "name": "Брекети для дітей",
+     "path": "/chernivtsi/service/dytyacha-stomatologiya/brekety-dlya-ditej/"
+    },
+    {
+     "name": "Лікування ясен у дітей",
+     "path": "/chernivtsi/service/dytyacha-stomatologiya/likuvannya-yasen-u-ditej/"
+    },
+    {
+     "name": "Лікування карієсу у дітей Чернівці",
+     "path": "/chernivtsi/service/dytyacha-stomatologiya/likuvannya-kariyesu-u-ditej-chernivczi/"
+    }
+   ]
+  }
+ ],
+ "singles": []
+}
