@@ -373,7 +373,7 @@ def modals():
 <h2 id="m-call-t">Зворотний дзвінок</h2><p class="modal__lead">Передзвонимо та відповімо на всі запитання.</p>
 {lead_form("mc", button="Передзвоніть мені", with_service=False, kind="callback")}</div></div>
 <div class="modal modal--img" id="m-img" aria-hidden="true"><div class="modal__bg" data-modal-close></div>
-<div class="modal__box" role="dialog" aria-modal="true" aria-label="Перегляд зображення"><button class="close" data-modal-close aria-label="Закрити">{ico("close")}</button><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""></div></div>'''
+<div class="modal__box" role="dialog" aria-modal="true" aria-label="Перегляд зображення"><button class="close" data-modal-close aria-label="Закрити">{ico("close")}</button><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt=""></div></div>'''
 
 
 def mbar():
